@@ -9,3 +9,4 @@
 
 ## ลำดับการทำงาน
 Sorawit_0656: สร้าง Testcase สำหรับ FizzBuzz และ Merge เข้า main
+Aekkarin_0745: พัฒนา FizzBuzz.java และทดสอบด้วย JUnit ให้ผ่านทุก Testcase
